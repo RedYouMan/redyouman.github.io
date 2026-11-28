@@ -338,12 +338,11 @@ Le metriche che richiedono l'online, si suggerisce di farle in rete locale, dove
 - Passo 1, partita: Gioca una partita in rete, con orologio in rete di Scacchi-it-Net. Ognuno ha il suo orologio, ma come se fosse sempre uno solo, sincronizzato tra loro. Dopo aver mosso, l'allievo stesso switcha l'orologio all'avversario con AltT. Per sapere il tempo consumato, usa AltO, che sincronizza i minuti consumati localmente con l'altro. Durante la partita l'allievo guarda la posizione. Se vedente guarda con gli occhi, se non vedente usa Ctrl+D.
 - Passo 2, switch e tempo: L'allievo stesso sa quanto tempo gli resta dall'orologio in rete. Quando l'allievo gioca una mossa con meno di 30 secondi sull'orologio in rete, quella mossa è zeitnot. Le altre sono tempo normale.
 - Passo 3, file partita: Fai extractGame con nome room e nome file da analizzare. Ti dà il file di output della partita, in notazione algebrica, da sottoporre poi a coachGame
-- Passo 4, verifica: Verifica nel file se catture, enpassant, promozioni sono riportate correttamente. Se c'è un errore, correggilo prima di andare avanti.
-- Passo 5, metti in registrazioni: Metti il file di output della partita in cartella registrazioni.
-- Passo 6, analisi: Lancia CoachGame con nome file .txt e colore b oppure n. Prendi il CPL di ogni mossa.
+- Passo 4, metti in registrazioni: Metti il file di output della partita in cartella registrazioni.
+- Passo 5, analisi: Lancia CoachGame con nome file .txt e colore b oppure n. Prendi il CPL di ogni mossa.
 
 - Poi, uguale per i due modi:
-- Passo 7, dividi: Fai due medie. Media CPL in tempo normale. Media CPL in zeitnot.
+- Passo 6, dividi: Fai due medie. Media CPL in tempo normale. Media CPL in zeitnot.
 - Formula semplice: Peggioramento uguale media CPL in zeitnot meno media CPL in tempo normale.
 - Esempio: Media CPL tempo normale uguale 35. Media CPL zeitnot uguale 95. Calcolo: 95 meno 35 uguale 60. Peggioramento uguale 60.
 - Cosa fa l'insegnante, storico dei progressi: Per ogni partita annota data, avversario, modo usato, 1 offline con un orologio solo usato alternativamente o 2 in rete con orologi sincronizzati come se fosse uno solo, numero mosse in zeitnot, media CPL tempo normale, media CPL zeitnot, peggioramento. Lo mette in uno storico dei progressi, data dopo data. La prossima volta, prima di iniziare, guarda lo storico e controlla se il peggioramento sta scendendo.
