@@ -1,5 +1,9 @@
 Le regole principali del programma solitario
 
+Novità: solitarioNV è alla versione 2.5 per risoluzione di un bug.
+mentre solitario.exe è alla sua versione attuale.
+
+Ecco le regole:
 1 - si mettono 6 carte a terra su quelle che si chiamano pile di terra
 
 2 - gli assi vanno automaticamente fuori su quelle che si chiamano pile di assi
