@@ -9,7 +9,7 @@ categories: blog
 
 Scacchi-it (si legge Scacchi-trattino-it) di Rosario Turco
 
-## Gioco scacchi per ciechi gratis
+## Scacchi-it autore Rosario Turco
 
 Se sei cieco o non vedente e cerchi un gioco di scacchi gratis da scaricare, sei nella pagina giusta.
 Scarichi Scacchi-it, giochi offline con la voce, con NVDA e JAWS, senza account e senza pubblicità.
