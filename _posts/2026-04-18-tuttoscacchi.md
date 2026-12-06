@@ -37,11 +37,11 @@ Potrai esaminare come realizzare la ROTN versione 1.9 (Readable Ordered Text Not
 
 ## Scacchi-it ecosistema per vedenti e non vedenti ultima versione 15.0stabile
 
-Scacchi-it versione 15.0, ecosistema tiflologico inclusivo, italiano con la ROTN, per Windows 10 o 11, gratis, portable, compatibile con screen reader NVDA, JAWS e display Braille.
+Scacchi-it versione 15.0, ecosistema tiflologico inclusivo, italiano con la ROTN, per Windows, gratis, portable, compatibile con screen reader NVDA, JAWS e display Braille.
 
 ## Scacchi-it da dove si scarica
 
-Se cerchi Scacchi-it download gratis Windows, Scacchi-it si scarica da qui per Windows 10 e 11, gratis, portable, senza account e senza pubblicità.
+Se cerchi Scacchi-it download gratis Windows, Scacchi-it si scarica da qui per Windows , gratis, portable, senza account e senza pubblicità.
 
 [Scarica Scacchi-it per Windows - download diretto](https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/repo/scacchiGr.7z)
 
@@ -238,7 +238,7 @@ _Quali sono le differenze rispetto alle piattaforme online generiche?_
 Le piattaforme online generiche sono commerciali, con milioni di utenti, pubblicità e server centralizzati. Scacchi-it è un programma didattico locale italiano, gratuito, senza pubblicità, offline, open source e open data. Non è concorrente, è alternativo per scuole, circoli, non vedenti e chi vuole un archivio proprio senza account.
 
 _Scacchi-it funziona solo su Windows?_
-Sì, volutamente. Scacchi-it è un programma nativo per Windows 10 e 11, gratuito, portable e utilizzabile offline al 100%. Questa scelta garantisce la massima compatibilità con gli screen reader NVDA, JAWS e display Braille, senza latenze da browser. Per Android esiste Scacchi-app separata. Offline vuol dire che in classe senza internet funziona, le piattaforme online no.
+Sì, volutamente. Scacchi-it è un programma nativo per Windows, gratuito, portable e utilizzabile offline al 100%. Questa scelta garantisce la massima compatibilità con gli screen reader NVDA, JAWS e display Braille, senza latenze da browser. Per Android esiste Scacchi-app separata. Offline vuol dire che in classe senza internet funziona, le piattaforme online no.
 
 _Posso giocare a scacchi a casa gratis se sono non vedente?_
 Sì. Scarichi Scacchi-it, lo apri a casa, giochi offline senza internet, senza account e senza pubblicità, con NVDA o JAWS. Puoi allenarti da solo contro Stockfish o giocare in rete con un amico.
@@ -292,7 +292,7 @@ _Scacchi-it: la palestra di gioco e cognitiva di Scacchi-it, con metriche HIC, p
       "name": "Posso giocare a scacchi a casa gratis se sono non vedente?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sì. Scacchi-it è un programma gratuito per Windows 10 e 11, utilizzabile a casa offline, senza internet, senza account e senza pubblicità, con screen reader NVDA, JAWS e display Braille."
+        "text": "Sì. Scacchi-it è un programma gratuito per Windows, utilizzabile a casa offline, senza internet, senza account e senza pubblicità, con screen reader NVDA, JAWS e display Braille."
       }
     },
     {
@@ -308,7 +308,7 @@ _Scacchi-it: la palestra di gioco e cognitiva di Scacchi-it, con metriche HIC, p
       "name": "Scacchi-it funziona solo su Windows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sì, volutamente. Programma nativo per Windows 10 e 11, gratuito, portable e offline al 100% per garantire massima compatibilità con screen reader NVDA, JAWS e display Braille. Per Android esiste Scacchi-app separata."
+        "text": "Sì, volutamente. Programma nativo per Windows, gratuito, portable e offline al 100% per garantire massima compatibilità con screen reader NVDA, JAWS e display Braille. Per Android esiste Scacchi-app separata."
       }
     },
     {
@@ -346,7 +346,7 @@ _Scacchi-it: la palestra di gioco e cognitiva di Scacchi-it, con metriche HIC, p
   "name": "Scacchi-it",
   "alternateName": ["Scacchi it"],
   "applicationCategory": "GameApplication",
-  "operatingSystem": "Windows 10, Windows 11",
+  "operatingSystem": "Windows",
   "author": {
     "@type": "Person",
     "name": "Rosario Turco"
