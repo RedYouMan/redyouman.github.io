@@ -7,8 +7,6 @@ categories: blog
 
 # Scacchi-it di Rosario Turco - Human Interaction Cognition (HIC)
 
-Scacchi-it (si legge Scacchi-trattino-it) di Rosario Turco
-
 ## Scacchi-it applicativo scacchistico italiano per didattica e inclusione vedenti e non vedenti
 
 Se cerchi un applicativo di scacchi per windows per la didattica e inclusivo puoi scaricare Scacchi-it da questa pagina.
@@ -21,22 +19,11 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Questa pagina è dedicata a tutti gli appassionati di scacchi. Nel seguito troverete le versioni stabili di Scacchi-it e delle utility correlate, oltre ad articoli di interesse.
-
-## "Scacchi-it"
-
-Scacchi-it è open source e open data.
-I sorgenti li puoi esaminare dopo aver clonato il repository col comando:
-git clone https://github.com/RedYouMan/scacchi
-Potrai esaminare come realizzare la ROTN versione 1.9 (Readable Ordered Text Notation).
+Questa pagina è dedicata a tutti gli appassionati di scacchi. Nel seguito troverete la presentazione del progetto, la versione stabile di Scacchi-it , oltre ad articoli di interesse.
 
 ![Immagine della scacchiera di Scacchi-it, con console e orologio](/images/scacchi-finestra.png)
 
 [Audio presentazione Scacchi-it](/audio/audio_scacchi.mp3)
-
-## Scacchi-it ecosistema per vedenti e non vedenti ultima versione 15.0stabile
-
-Scacchi-it versione 15.0, ecosistema tiflologico inclusivo, italiano con la ROTN, per Windows, gratis, portable, compatibile con screen reader NVDA, JAWS e display Braille.
 
 ## Scacchi-it da dove si scarica
 
@@ -45,6 +32,15 @@ Se cerchi Scacchi-it download gratis Windows, Scacchi-it si scarica da qui per W
 [Scarica Scacchi-it per Windows - download diretto](https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/repo/scacchiGr.7z)
 
 [Manuale Scacchi-it](https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/tutorials/scacchiGr.txt)
+
+## applicativo Scacchi-it open source ultima versione 15.0
+
+Scacchi-it è open source e open data.
+I sorgenti li puoi esaminare dopo aver clonato il repository col comando:
+git clone https://github.com/RedYouMan/scacchi
+Potrai esaminare come realizzare la ROTN versione 1.9 (Readable Ordered Text Notation).
+
+Scacchi-it ecosistema tiflologico inclusivo, italiano con la ROTN, per Windows, gratis, portable, compatibile con screen reader NVDA, JAWS e display Braille.
 
 ## Scacchi-it: saggi multidisciplinari
 
