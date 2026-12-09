@@ -9,6 +9,10 @@ categories: blog
 
 Scacchi-it (si legge Scacchi-trattino-it) di Rosario Turco
 
+## Scacchi-it applicativo scacchistico italiano per didattica e inclusione vedenti e non vedenti
+
+Se cerchi un applicativo di scacchi per windows per la didattica e inclusivo puoi scaricare Scacchi-it da questa pagina.
+
 ## Scacchi-it autore Rosario Turco
 
 Se sei cieco o non vedente e cerchi un gioco di scacchi gratis da scaricare, sei nella pagina giusta.
