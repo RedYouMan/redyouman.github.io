@@ -101,7 +101,7 @@ A casa puoi:
 - giocare offline contro Stockfish, con 21 livelli di difficoltà
 - studiare le aperture con l'Openings Trainer
 - usare il coachFEN e il coachGame per capire le tue mosse
-- usare l'orologio per le partite lampo
+- usare l'orologio per le partite lampo o quello di rete condiviso senza latenza.
 - registrare la partita in PGN e crearla con la ROTN
 
 A differenza delle piattaforme online, qui nessuno ti scrive in chat, nessuna pubblicità interrompe lo screen reader, nessun account ti chiede dati. A casa, sei tranquillo.
@@ -220,6 +220,16 @@ I 100 migliori finali di scacchi
 ## Diagrammi scacchistici accessibili per editori scolastici e libri di scacchi
 
 Se sei un editore scolastico e cerchi diagrammi scacchistici accessibili per libri, ebook e dispense, sei nella pagina giusta. Usa ROTN v1.9 come alternativa testo ai diagrammi come immagini. Scarica tutto da questa pagina.
+
+## Scacchi-it consente autonomia totale al non vedente
+
+Con Scacchi-it si può giocare offline o online: in rete locale o in vpn (anche Hamachi).
+In rete si può proporre in remoto la patta, si può segnalare il pezzo a cui promuovere un pedone, si gioca con orologio di rete condiviso
+senza latenze, che riporta il tempo effettivamente consumato da ogni giocatore.
+Sipuò utilizzare la AI per analizzare i report di coachGame per farsi spiegare perchè la partita è andata in quel modo.
+Si consiglia un metodo per trasformare un audio di iphone in file pgn.
+Sono fornite utility per creare diagrammi vettoriali svg e un make-pgn.
+Si può giocare contro stockfish, registrare la partita e farla analizzare dal coachGame.
 
 ## Per editori: proposta per diagrammi scacchistici accessibili con ROTN v1.9
 
