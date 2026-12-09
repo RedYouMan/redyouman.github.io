@@ -226,8 +226,9 @@ Se sei un editore scolastico e cerchi diagrammi scacchistici accessibili per lib
 Con Scacchi-it si può giocare offline o online: in rete locale o in vpn (anche Hamachi).
 In rete si può proporre in remoto la patta, si può segnalare il pezzo a cui promuovere un pedone, si gioca con orologio di rete condiviso
 senza latenze, che riporta il tempo effettivamente consumato da ogni giocatore.
-Sipuò utilizzare la AI per analizzare i report di coachGame per farsi spiegare perchè la partita è andata in quel modo.
-Si consiglia un metodo per trasformare un audio di iphone in file pgn.
+Si può fare l'analisi delle mosse sospette in rete (sperimentale).
+Si può utilizzare la AI per analizzare i report di coachGame per farsi spiegare perchè la partita è andata in quel modo.
+Viene consigliato un metodo per trasformare un audio di iphone in un file pgn.
 Sono fornite utility per creare diagrammi vettoriali svg e un make-pgn.
 Si può giocare contro stockfish, registrare la partita e farla analizzare dal coachGame.
 
