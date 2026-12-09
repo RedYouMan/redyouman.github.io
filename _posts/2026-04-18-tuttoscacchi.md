@@ -13,11 +13,6 @@ Scacchi-it (si legge Scacchi-trattino-it) di Rosario Turco
 
 Se cerchi un applicativo di scacchi per windows per la didattica e inclusivo puoi scaricare Scacchi-it da questa pagina.
 
-## progetto Scacchi-it autore Rosario Turco
-
-Se sei cieco o non vedente e cerchi un gioco di scacchi gratis da scaricare, sei nella pagina giusta.
-Scarichi Scacchi-it, giochi offline con la voce, con NVDA e JAWS, senza account e senza pubblicità.
-
 ## Scacchi per non vedenti su Windows
 
 _ROTN v1.9: ROTN = Readable Ordered Text Notation (def. ufficiale, ex ROT Notation fino a v1.8)._
@@ -86,6 +81,11 @@ La Human Interaction Cognition di Scacchi-it con 20 Metriche
 
 [I versi di Scacchi-it](https://redyouman.github.io/blog/2026/10/13/poesia.html)
 [Una scacchiera per tutti](https://redyouman.github.io/blog/2026/11/24/una-scacchiera.html)
+
+## progetto Scacchi-it autore Rosario Turco
+
+Se sei cieco o non vedente e cerchi un gioco di scacchi gratis da scaricare, sei nella pagina giusta.
+Scarichi Scacchi-it, giochi offline con la voce, con NVDA e JAWS, senza account e senza pubblicità.
 
 > Scacchi-it: software gratuito per scacchi a scuola, per l'inclusione scolastica di vedenti e non vedenti insieme, in classe e a casa.
 
