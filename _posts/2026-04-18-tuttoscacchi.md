@@ -510,9 +510,9 @@ Scacchi-it consente di:
 41 - utilizzare un coachGame per analizzare un file di partita registrata
 42 - incollare una ROTN proveniente da file o da estensioni browser
 43 - creare un Database di posizioni classificate secondo le esigenze didattiche con un simpleEditor
-44 - accorpare il log del gioco online multiplayer per room
+44 - accorpare il log del gioco online multiplayer per room(sortLog)
 45 - utilizzare la copia per prendere una fen da un portale web o un pdf e incollarla su Scacchi-it
-46 - estrarre la FEN con CtrlE da una posizione ROTN sulla scacchiera mandandola verso la console
+46 - estrarre la FEN con CtrlE da una posizione ROTN sulla scacchiera, mandandola verso la console
 47 - ottenere una immagine svg da una FEN
 48 - ottenere a fronte di un colore lo schieramento desiderato (CtrlD)
 49 - creare un pgn con le partite registrate
