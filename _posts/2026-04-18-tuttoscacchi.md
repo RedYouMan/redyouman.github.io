@@ -463,3 +463,67 @@ Se cerchi scacchi a scuola per inclusione, vedenti e non vedenti insieme, Scacch
 ## Scacchi Scacchi-it ecosistema framework
 
 Scacchi-it è un ecosistema tiflologico per il gioco degli scacchi per vedenti e non vedenti, per studiare a casa e a scuola e partecipare a corsi inclusivi.
+
+## Le 60 funzionalità di Scacchi-it
+
+Scacchi-it consente di:
+1 - navigare, con frecce e mouse, sulla scacchiera dando informazioni di pezzi e case vuote
+2 - scegliere il lato della scacchiera o il punto di vista da cui giocare
+3 - inserire le mosse del Bianco e del Nero
+4 - controllare il diritto di mossa (Bianco o Nero)
+5 - registrare o meno la partita con notazione algebrica scacchistica italiana (CtrlW per registrare)
+6 - sospendere la partita per riprenderla quando si vuole (Ctrl-S)
+7 - riprendere una partita sospesa, continuando a registrare, se prima lo stavamo facendo. Inoltre la ripresa di una partita non registrata col computer, fa continuare a giocare con quest'ultimo (CtrlR)
+8 - caricare dei problemi scacchistici da risolvere (CtrlP)
+9 - poter fare l'undo delle mosse nella fase di studio e non di gioco (annullamento delle mosse CtrlU)
+10 - controllare che le mosse siano corrette rispetto alle regole dei pezzi
+11 - controllare lo scacco al re, lo scacco matto, lo stallo e le patte elementari
+12 - mettere a conoscenza, nel caso di ripresa di una partita, della possibilità dell'enpassant, verificandone l'utilizzo
+13 - fare Abbandono da parte del re (CtrlL)
+14 - scegliere di giocare contro il computer (CtrlZ)
+15 - scegliere il livello di gioco contro il computer
+16 - usare le posizioni o i problemi scritti con una ROT notation per Non Vedenti che informa sulla posizione in termini di descrizione del problema, disposizione dei pezzi del bianco e del nero, il punto di vista da cui giocare, il tratto, l'ultimo numero di mossa giocato dal bianco
+17 - controllare la correttezza dei file dei problemi scritti a mano
+18 - far risolvere i problemi al computer
+19 - leggere il manuale da browser
+20 - vedere animazione della mossa dei pezzi
+21 - utilizzare le frecce e return oppure il mouse per giocare
+22 - sintesi vocale in italiano con messaggi verbosi su console
+23 - sonoro del toc di gioco di un pezzo
+24 - chiudere la scacchiera con CtrlQ oppure con il mouse sulla crocetta della finestra "Scacchi-it"
+25 - utilizzare Alt-Tab per spostarsi da scacchiera a console per inserire informazioni e ulteriore Alt-Tab per tornare a giocare
+26 - utilizzare in modo configurabile il motore di gioco stockfish
+27 - ottenere la valutazione della posizione sia dopo ogni semimossa del nero e sia durante la sospensione col computer
+28 - poter fare un tuning dei parametri del chess engine
+29 - ottenere una analisi delle prime 'multiPV' principali varianti che si possono intraprendere
+30 - usare un orologio
+31 - forzare con CtrlA il computer a giocare l'apertura che si desidera, creandosi anche un openings book personalizzato
+32 - utilizzare un Openings Trainer, per apprendere le aperture di gioco
+33 - essere utilizzato su un video grande per presentazioni o lezioni
+34 - reinizializzare la scacchiera con CtrlN
+35 - giocare online
+36 - incollare la FEN su console
+37 - leggere una FEN con estensione browser e ottenere negli appunti la ROTN
+38 - validare una FEN
+39 - sapere la miglior mossa da fare su una FEN (coachFEN)
+40 - autoinstallare stockfish la prima volta se non esiste nella cartella engine
+41 - utilizzare un coachGame per analizzare un file di partita registrata
+42 - incollare una ROTN proveniente da file o da estensioni browser
+43 - creare un Database di posizioni classificate secondo le esigenze didattiche con un simpleEditor
+44 - accorpare il log del gioco online multiplayer per room
+45 - utilizzare la copia per prendere una fen da un portale web o un pdf e incollarla su Scacchi-it
+46 - estrarre la FEN con CtrlE da una posizione ROTN sulla scacchiera mandandola verso la console
+47 - ottenere una immagine svg da una FEN
+48 - ottenere a fronte di un colore lo schieramento desiderato (CtrlD)
+49 - creare un pgn con le partite registrate
+50 - usare la utility extractGame per ottenere dal serverScacchi un file di testo in notazione algebrica e da sottoporre a make-pgn
+51 - comunicare un accordo di patta su rete, accettabile o rifiutabile
+52 - disporre di un orologio su rete condivisosenza latenza di rete
+53 - comunicare su rete a quale pezzo viene promosso un pedone
+54 - utilizzare una AI esterna
+55 - fare l'analisi di mosse sospette (sperimentale) se si gioca online
+56 -disporre di un metodo per trasformare un audio di partita fatta con iphone in un file con notazione algebrica e ottenere da esso il pgn
+57 -disporre di un client email come Mozilla Thunderbird (open source) per comunicazioni ai circoli
+58 - disporre di whatsapp per comunicare all'altro giocatore il nome della room per giocare
+59 disabilitare anche stockfish su online per evitare uso a mano con comandi uci Vedi paragrafo relativo.
+60 disabilitare in automatico su online (con CtrlI) sia coachFEN che coachGame
