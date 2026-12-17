@@ -86,7 +86,7 @@ Scarichi Scacchi-it, giochi offline con la voce, con NVDA e JAWS, senza account 
 > Scacchi-it: software gratuito per scacchi a scuola, per l'inclusione scolastica di vedenti e non vedenti insieme, in classe e a casa.
 
 > Scacchi-it è il programma gratuito per imparare gli scacchi a casa per vedenti, non vedenti, ciechi e ipovedenti. Didattica scacchi a casa, da soli o in rete: impari, ti alleni e giochi in autonomia con screen reader NVDA, JAWS e display Braille, senza bisogno di vedere la scacchiera.
-> Adatto alle scuole e ai corsi tenuti da istruttori , per didattica inclusiva a vedenti e non vedenti insieme, in classe e a casa. Permette l'uso di metriche Human Interaction Cognition per la valutazione dei progressi dell'allievo. Funziona offline, in rete locale della scuola e anche in rete, senza account e senza server centrali.
+> Adatto alle scuole e ai corsi tenuti da istruttori , per didattica inclusiva a vedenti e non vedenti insieme, in classe e a casa. Permette durante la didattica l'undo delle mosse per analisi di varianti, l'uso di metriche Human Interaction Cognition per calcolare e valutare i progressi dell'allievo. Funziona offline, in rete locale della scuola e anche in rete, senza account e senza server centrali.
 
 ## Giocare a scacchi a casa, gratis, da non vedente
 
@@ -112,9 +112,11 @@ Consigliabile come affiancamento a scacchiere tattili per una didattica completa
 
 Con Scacchi-it potrai giocare offline/online multiplayer Hamachi con le room, anche contro Stockfish offline con 21 livelli di difficoltà, imparare aperture con un Openings Trainer che usa standard PGN, ottenere suggerimenti dal coachFEN o dal coachGame integrati.
 Potrai usare un orologio scacchistico per allenarti a partite lampo e per abituarti ai tornei.
+Potrai usare un orologio in rete condiviso senza latenza.
 Potrai registrare la partita su file con notazione algebrica e creare i tuoi file PGN.
 Potrai creare qualsiasi posizione con la ROTN versione 1.9 (Readable Ordered Text Notation) anche con il simpleEditor che ti aiuta a popolare il tuo Database di posizioni oppure incollare a Scacchi-it una FEN disponibile o una ROTN con incolla-ROTN.
 ROTN + simpleEditor = file ROTN creati sempre corretti.
+Potrai usare il sortLog per avere le mosse ordinate in ogni room dei log del serverScacchi.
 Potrai con extractGame estrarre dal serverScacchi online la partita testuale in notazione algebrica per poi usare il make-pgn.
 Scacchi-it utilizza sintesi vocale e una grafica moderna SFML con animazione delle mosse e utilizzo di mouse e tastiera.
 Scacchi-it fornisce estensioni browser per prelevare FEN da portali e tradurla in ROTN.
@@ -122,7 +124,7 @@ Fornisce, inoltre, con Ctrl+D la disposizione di uno schieramento per aiutare a 
 I circoli possono ottenere dal log del server online, tutte le mosse e l'esito di ogni partita.
 Scacchi-it dà la possibilità di ottenere una immagine SVG dalla posizione sulla scacchiera.
 Scacchi-it, oltre per il gioco offline/online, è fortemente indicato anche per la didattica inclusiva e la preparazione ai tornei.
-
+Molto utile nella didattica l'undo delle mosse, durante la dimostrazione delle varianti.
 Scacchi-it è un progetto open source pensato esclusivamente per l'insegnamento, la didattica e le partite amatoriali. Il software viene fornito "così com'è", senza alcuna garanzia. Non è destinato né omologato per l'uso diretto in tornei ufficiali: per qualsiasi impiego in ambito agonistico si raccomanda un'adeguata fase di sperimentazione preventiva sotto la piena responsabilità degli organizzatori.
 
 Progettato dall'ingegnere e ricercatore indipendente Rosario Turco, un non vedente, per la inclusione e la totale autonomia dei non vedenti.
@@ -475,7 +477,7 @@ Scacchi-it consente di:
 6 - sospendere la partita per riprenderla quando si vuole (Ctrl-S)
 7 - riprendere una partita sospesa, continuando a registrare, se prima lo stavamo facendo. Inoltre la ripresa di una partita non registrata col computer, fa continuare a giocare con quest'ultimo (CtrlR)
 8 - caricare dei problemi scacchistici da risolvere (CtrlP)
-9 - poter fare l'undo delle mosse nella fase di studio e non di gioco (annullamento delle mosse CtrlU)
+9 - poter fare l'undo delle mosse nella fase didattica di studio e non di gioco (annullamento delle mosse CtrlU)
 10 - controllare che le mosse siano corrette rispetto alle regole dei pezzi
 11 - controllare lo scacco al re, lo scacco matto, lo stallo e le patte elementari
 12 - mettere a conoscenza, nel caso di ripresa di una partita, della possibilità dell'enpassant, verificandone l'utilizzo
