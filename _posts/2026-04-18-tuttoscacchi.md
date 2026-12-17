@@ -527,5 +527,5 @@ Scacchi-it consente di:
 56 -disporre di un metodo per trasformare un audio di partita fatta con iphone in un file con notazione algebrica e ottenere da esso il pgn
 57 -disporre di un client email come Mozilla Thunderbird (open source) per comunicazioni ai circoli
 58 - disporre di whatsapp per comunicare all'altro giocatore il nome della room per giocare
-59 disabilitare anche stockfish su online per evitare uso a mano con comandi uci Vedi paragrafo relativo.
-60 disabilitare in automatico su online (con CtrlI) sia coachFEN che coachGame
+59- disabilitare anche stockfish su online per evitare uso a mano con comandi uci Vedi paragrafo relativo.
+60 - disabilitare in automatico su online (con CtrlI) sia coachFEN che coachGame
